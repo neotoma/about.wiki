@@ -19,7 +19,7 @@ HTML is by far the best bang for our buck. Source-specific formatting is familia
 
 Source-specific styles can be full desktop/web experience, embedded, or archive. See examples at the bottom of this page.
 
-Implementation detail: can't store and serve multi-file site (HTML, CSS, images, etc) on Dropbox since it doesn't support long-lived URLs to raw files. Maybe not others either? One workaround is embedded images (e.g. w/CDATA). Definitely not ideal. Obviously not a problem on local HDD though. Maybe just require Dropbox client to d/l to hard drive for full experience?
+Implementation detail: can't store and serve multi-file site (HTML, CSS, images, etc) on Dropbox since it doesn't support long-lived URLs to raw files. Maybe other cloud storage providers do? One workaround is embedded images (e.g. w/CDATA). Definitely not ideal. Obviously not a problem on local HDD though. Maybe just require Dropbox client to d/l to hard drive for full experience?
 
 
 ### Republish elsewhere
