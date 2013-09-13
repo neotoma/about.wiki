@@ -1,12 +1,5 @@
 When we sync data from source social networks into user storage (e.g. Dropbox), we need to store it so that it's usable by both computers and humans for the use cases we care about. Here are some proposals for those format(s).
 
-Use cases:
-  * [Online backup](#online-backup)
-  * [Republish elsewhere](#republish-elsewhere)
-  * [Analytics](#analytics)
-  * ...
-
-
 ### Online backup
 
 Human-readable, nicely formatted. Interlinked and easy to navigate between related items. Ideally also render media attachments (images, video).
