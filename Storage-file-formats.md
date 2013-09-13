@@ -9,12 +9,13 @@ Human-readable, nicely formatted. Interlinked and easy to navigate between relat
 Alternatives:
   * HTML with standardized, source-independent styling
   * Plain text
+  * [oEmbed](http://oembed.com/) or something similar? Didn't find much.
   * Spreadsheet, e.g. Zoho, Excel, Google Docs
   * Styled spreadsheet, e.g. Ning, Salesforce
   * Screenshot images
   * Other proprietary
 
-HTML is by far the best bang for our buck. Source-specific formatting is familiar, builds trust since it looks like we "got it right", and might be easier to do. Generic formatting is consistent across source types, and isn't as susceptible to skew over time.
+HTML is by far the best bang for our buck. Source-specific formatting is familiar, builds trust since it looks like we "got it right", and might be easier to do. Generic formatting is consistent across source types, and isn't as susceptible to skew over time. We should see if  [SocialSafe](http://socialsafe.net/), [ThinkUp](http://thinkup.com/), etc have existing generic templates.
 
 Source-specific styles can be full desktop/web experience, embedded, or archive. See examples at the bottom of this page.
 
