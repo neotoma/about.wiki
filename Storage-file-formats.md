@@ -1,6 +1,6 @@
-When we sync data from source social networks into user storage (e.g. Dropbox), we need to store it so that it's usable by both computers and humans for the use cases we care about. Here are some proposals for those format(s).
+When we sync data from source social networks into user storage (e.g. Dropbox), we need to store it so that it's usable by both computers and humans for the use cases we care about. Here are some proposals for those format(s), organized by end user use case.
 
-### Online backup
+### Sync (aka online backup)
 
 Human-readable, nicely formatted. Interlinked and easy to navigate between related items. Ideally also render media attachments (images, video).
 
@@ -36,9 +36,9 @@ Alternatives:
 UI: Need sync status dashboard similar to the one for synching from sources to storage. Otherwise rendering is live in destination, so no need for our own format.
 
 
-### Analytics
+### Personal analytics
 
-Source data is same machine-readable format for republishing elsewhere. Final destination is database and/or data warehouse. Trivially shardable by user, no aggregation or joins across users, so simple (eventually sharded) MySQL may be fine.
+Source data is same machine-readable format for republishing elsewhere. Final destination is database and/or data warehouse. Trivially shardable by user, no aggregation or joins across users, so simple (eventually sharded) Postgres or MySQL is probably fine.
 
 UI: lots of personal analytics examples. Investigate what [SocialSafe](http://socialsafe.net/), [ThinkUp](http://thinkup.com/), [Klout](http://klout.com/) (ugh), other social dashboard products do.
 
