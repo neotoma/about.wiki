@@ -45,14 +45,25 @@ UI: lots of personal analytics examples. Investigate what [SocialSafe](http://so
 ### Appendix: current source styles
 
 Facebook web:
-![facebook_web](https://f.cloud.github.com/assets/778068/1136485/7c1f801c-1c44-11e3-94bc-e00052c059d9.png)
+
+![facebook_web](https://f.cloud.github.com/assets/778068/1136573/af82a7d4-1c46-11e3-8d1b-523935b0b68a.png)
+
 Facebook archive:
-![facebook_archive](https://f.cloud.github.com/assets/778068/1136483/7bf20fce-1c44-11e3-8611-490baa04a4c6.png)
-Twitter web:
-![twitter_web](https://f.cloud.github.com/assets/778068/1136484/7c0f4382-1c44-11e3-91ae-b15a2f3615f3.png)
+
+![facebook_archive](https://f.cloud.github.com/assets/778068/1136571/af6272c0-1c46-11e3-8172-f63c43050508.png)
+
 Twitter archive:
-![twitter_archive](https://f.cloud.github.com/assets/778068/1136489/7c2f3912-1c44-11e3-96d2-e17d85013df1.png)
-Google+ web:
-![google _web](https://f.cloud.github.com/assets/778068/1136488/7c22de1a-1c44-11e3-9afb-0a282a6a5239.png)
-Google+ archive:
-![google _archive](https://f.cloud.github.com/assets/778068/1136487/7c2258d2-1c44-11e3-9c27-0a200e9240a4.png)
+
+![twitter_archive](https://f.cloud.github.com/assets/778068/1136576/af82f8a6-1c46-11e3-944f-16153a126e3a.png)
+
+Twitter web:
+
+![twitter_web](https://f.cloud.github.com/assets/778068/1136575/af848bbc-1c46-11e3-8646-8955fb0d7c9e.png)
+
+Google  archive:
+
+![google _archive](https://f.cloud.github.com/assets/778068/1136572/af82591e-1c46-11e3-823e-ac82db5f9f7d.png)
+
+Google  web:
+
+![google _web](https://f.cloud.github.com/assets/778068/1136574/af83a9e0-1c46-11e3-8424-220c34043fce.png)
