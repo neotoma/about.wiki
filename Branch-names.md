@@ -1,4 +1,4 @@
-Branch names *should*:
+Branch names used across all of the organization's repositories *should*:
 
 - Be lowercased and kebab-cased
 - Use the imperative mood with an action that indicates the branch's main accomplishment
