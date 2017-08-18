@@ -4,10 +4,53 @@ This document outlines the objectives and top-level requirements for the complet
 
 ## 1. [Waiting list distribution](https://github.com/orgs/neotoma/projects/1)
 
-On October 16th, I posted a link to a waiting list for the app to [Facebook](https://www.facebook.com/markmhendrickson/posts/914783768877) and [Twitter](https://twitter.com/markymark/status/786573284028456961) and collected the email addresses of over 250 friends and family.
+On October 16th, [Mark Hendrickson](https://github.com/markmhx) posted a link to a waiting list for the app to [Facebook](https://www.facebook.com/markmhendrickson/posts/914783768877) and [Twitter](https://twitter.com/markymark/status/786573284028456961) and collected the email addresses of over 250 friends and family. These people are expecting "first look" at the app and constitute a friendly audience for baseline testing reception of the app and surfacing usability issues.
+
+### Distribution events:
+
+- Email to waiting list members
 
 ### Objectives:
 
-- Measure conversion rates from invite email opens to web app visits through onboarding flow to backup dashboard.
+- Measure conversion rates from invite email opens to web app visits through onboarding flow to backup dashboard
+- Learn about usability issues via bug reports
 - Learn qualitatively about UI interactions from FullStory reviews of user sessions
 - Learn qualitatively about new user reactions from emailed survey about initial impressions and thoughts
+
+### Broad requirements:
+
+- Basic functional, bug-free initial user experience through onboarding until dashboard, visualizing the historical backup of data from a limited selection of sources, storages and content types.
+- Event and FullStory tracking through onboarding funnel until dashboard
+- Invite email with basic introductory information
+- Survey email with link to survey about initial impressions and thoughts
+
+### Not required:
+
+- App-based marketing materials since traffic is relatively trusting and will be given basic information material via an invite email
+
+## 2. [IndieWeb distribution](https://github.com/orgs/neotoma/projects/4)
+
+The IndieWeb community is comprised of many individuals actively interested in the idea of personal data ownership. [Mark Hendrickson](https://github.com/markmhx) has been a participant in their IRC channel and events, and a soft expectation has been set for release to the community once the app is ready. These people constitute a mission-friendly audience for baseline testing reception of the app, surfacing usability issues and possibility attracting contributor participation.
+
+### Distribution events:
+
+- List Neotoma on the IndieWeb website
+- Post link to app in IndieWeb IRC channel
+- Send link to app to IndieWeb email and social media contacts
+
+### Objectives:
+
+- Measure conversion rates from link clicks to web app visits through onboarding flow to backup dashboard
+- Learn qualitatively about UI interactions from FullStory reviews of user sessions
+- Learn qualitatively about new user reactions from emailed survey about initial impressions and thoughts
+
+### Broad requirements:
+
+- Descriptive app-based marketing materials (aka how does it work, what’s the result)
+- Identity app-based marketing materials (aka who we are)
+- Open source app-based marketing materials (aka how to contribute)
+- Expanded source and content type support (Twitter? Medium?)
+
+### Not required:
+
+- Purpose app-based marketing materials because audience is predisposed towards mission
