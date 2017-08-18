@@ -54,3 +54,25 @@ The IndieWeb community is comprised of many individuals actively interested in t
 ### Not required:
 
 - Purpose app-based marketing materials because audience is predisposed towards mission
+
+## 3. [Early adopter distribution](https://github.com/orgs/neotoma/projects/2)
+
+Members of the tech community that don't necessarily affiliate with IndieWeb and other similar communities constitute a new-tech-friendly audience for baseline testing reception of the app and surfacing usability issues.
+
+### Distribution events:
+
+- Publication to Product Hunt?
+
+### Objectives:
+
+- Measure conversion rates from link clicks to web app visits through onboarding flow to backup dashboard
+- Learn qualitatively about UI interactions from FullStory reviews of user sessions
+- Learn qualitatively about new user reactions from emailed survey about initial impressions and thoughts
+
+### Broad requirements:
+
+- Purpose app-based marketing materials (aka why use app)
+- Expanded source and content type support (Instagram? Tumblr?)
+
+
+
