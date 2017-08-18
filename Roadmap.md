@@ -37,6 +37,7 @@ The IndieWeb community is comprised of many individuals actively interested in t
 - List Neotoma on the IndieWeb website
 - Post link to app in IndieWeb IRC channel
 - Send link to app to IndieWeb email and social media contacts
+- Reach out to individuals associated loosely with IndieWeb (e.g. http://nownownow.com/)
 
 ### Objectives:
 
