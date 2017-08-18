@@ -74,5 +74,43 @@ Members of the tech community that don't necessarily affiliate with IndieWeb and
 - Purpose app-based marketing materials (aka why use app)
 - Expanded source and content type support (Instagram? Tumblr?)
 
+## 4. [Google search distribution](https://github.com/orgs/neotoma/projects/3)
 
+There may be a voluminous market of searchers for data backup solutions on Google that would constitute a purpose-primed audience for testing broad-market reception of the app.
 
+### Distribution events:
+
+- Submission to Google via Google Webmaster Tools
+
+### Objectives:
+
+- Measure conversion rates from Google search result clicks to web app visits through onboarding flow to backup dashboard
+- Learn qualitatively about UI interactions from FullStory reviews of user sessions
+- Learn qualitatively about new user reactions from emailed survey about initial impressions and thoughts
+
+### Broad requirements:
+
+- Search volume research
+- Informational marketing pages for sources and storages
+- Initial blog post content
+- Expanded source and content type support (Wordpress? Google+?)
+
+## 5. [Facebook ad campaign distribution](https://github.com/orgs/neotoma/projects/5)
+
+There may be a voluminous market of Facebook users with interests and characteristics that proxy interest in data backup solutions that would constitute a demographically-suitable audience for testing broad-market reception of the app and interest in upgrading to paid service levels.
+
+### Distribution events:
+
+- Launch of Facebook ad campaign(s)
+
+### Objectives:
+
+- Measure conversion rates from Facebook ad clicks to web app visits through onboarding flow to backup dashboard
+- Learn qualitatively about UI interactions from FullStory reviews of user sessions
+- Learn qualitatively about new user reactions from emailed survey about initial impressions and thoughts
+
+### Broad requirements:
+
+- Ad unit, targeting and campaign design and integration into Facebook
+- Ongoing sync capabilities with weekly summary emails
+- Pricing tiers for free and premium service levels
