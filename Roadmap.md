@@ -16,6 +16,7 @@ On October 16th, [Mark Hendrickson](https://github.com/markmhx) posted a link to
 - Learn about usability issues via bug reports
 - Learn qualitatively about UI interactions from FullStory reviews of user sessions
 - Learn qualitatively about new user reactions from emailed survey about initial impressions and thoughts
+- Learn about the storages and sources that users select for future support prioritization
 
 ### Broad requirements:
 
@@ -44,6 +45,7 @@ The IndieWeb community is comprised of many individuals actively interested in t
 - Measure conversion rates from link clicks to web app visits through onboarding flow to backup dashboard
 - Learn qualitatively about UI interactions from FullStory reviews of user sessions
 - Learn qualitatively about new user reactions from emailed survey about initial impressions and thoughts
+- Learn about the storages and sources that users select for future support prioritization
 
 ### Broad requirements:
 
@@ -69,6 +71,7 @@ Members of the tech community that don't necessarily affiliate with IndieWeb and
 - Measure conversion rates from link clicks to web app visits through onboarding flow to backup dashboard
 - Learn qualitatively about UI interactions from FullStory reviews of user sessions
 - Learn qualitatively about new user reactions from emailed survey about initial impressions and thoughts
+- Learn about the storages and sources that users select for future support prioritization
 
 ### Broad requirements:
 
@@ -88,6 +91,7 @@ There may be a voluminous market of searchers for data backup solutions on Googl
 - Measure conversion rates from Google search result clicks to web app visits through onboarding flow to backup dashboard
 - Learn qualitatively about UI interactions from FullStory reviews of user sessions
 - Learn qualitatively about new user reactions from emailed survey about initial impressions and thoughts
+- Learn about the storages and sources that users select for future support prioritization
 
 ### Broad requirements:
 
@@ -109,6 +113,7 @@ There may be a voluminous market of Facebook users with interests and characteri
 - Measure conversion rates from Facebook ad clicks to web app visits through onboarding flow to backup dashboard
 - Learn qualitatively about UI interactions from FullStory reviews of user sessions
 - Learn qualitatively about new user reactions from emailed survey about initial impressions and thoughts
+- Learn about the storages and sources that users select for future support prioritization
 
 ### Broad requirements:
 
