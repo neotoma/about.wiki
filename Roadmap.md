@@ -77,6 +77,7 @@ Members of the tech community that don't necessarily affiliate with IndieWeb and
 
 - Purpose app-based marketing materials (aka why use app)
 - Expanded source and content type support (Instagram? Tumblr?)
+- Privacy policy and terms of service
 
 ## 4. [Google search distribution](https://github.com/orgs/neotoma/projects/3)
 
@@ -120,3 +121,4 @@ There may be a voluminous market of Facebook users with interests and characteri
 - Ad unit, targeting and campaign design and integration into Facebook
 - Ongoing sync capabilities with weekly summary emails
 - Pricing tiers for free and premium service levels
+- Font licenses
