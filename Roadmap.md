@@ -53,6 +53,7 @@ The IndieWeb community is comprised of many individuals actively interested in t
 - Identity app-based marketing materials (aka who we are)
 - Open source app-based marketing materials (aka how to contribute)
 - Expanded source and content type support (Twitter? Medium?)
+- Privacy policy and terms of service
 
 ### Not required:
 
@@ -77,7 +78,6 @@ Members of the tech community that don't necessarily affiliate with IndieWeb and
 
 - Purpose app-based marketing materials (aka why use app)
 - Expanded source and content type support (Instagram? Tumblr?)
-- Privacy policy and terms of service
 
 ## 4. [Google search distribution](https://github.com/orgs/neotoma/projects/3)
 
