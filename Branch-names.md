@@ -9,6 +9,7 @@ Prefixes:
 - "features": For new functionality
 - "fixes": For bug fixes
 - "improvements": For improvements to existing functionality
+- "refactors": For non-functional changes intended to improve the quality of code
 
 Valid branch names:
 
